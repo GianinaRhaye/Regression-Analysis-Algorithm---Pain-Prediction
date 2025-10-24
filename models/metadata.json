@@ -1,0 +1,18 @@
+{
+  "prepared_utc": "2025-09-05T11:53:09.005591Z",
+  "random_state": 42,
+  "predictors": [
+    "pulse",
+    "resp",
+    "spo2"
+  ],
+  "target": "pain",
+  "n_records_after_rule": 2739,
+  "train_size": 2079,
+  "test_size": 660,
+  "train_admissions": 78,
+  "test_admissions": 27,
+  "selected_model": "SVR(RBF, C=10, gamma='scale')",
+  "data_file": "C:\\Users\\Gianina Navalta\\OneDrive - Solent University\\Regression Pain Prediction\\001-Supplemental_data---Panaggio_et_al---PLOS_CB.csv",
+  "data_sha256": "e953b22a4c6e04600820196d23df200c2325a1d554ec101e1635b18d6d4fcc44"
+}
